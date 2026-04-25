@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress Block Prototype</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="visual-container">
+            <span class="block-title">Progress</span>
+            <div class="progress-wrapper" id="progressBlock">
+                <svg viewBox="0 0 120 120">
+                    <circle class="ring-bg" cx="60" cy="60" r="50" />
+                    <circle class="ring-fill" id="progressFill" cx="60" cy="60" r="50" />
+                </svg>
+            </div>
+        </div>
+
+        <div class="controls-container">
+            <div class="control-row">
+                <div class="input-box">
+                    <input type="number" id="valueInput" min="0" max="100" value="0">
+                </div>
+                <span class="control-label">Value</span>
+            </div>
+
+            <div class="control-row">
+                <label class="ios-switch">
+                    <input type="checkbox" id="animateToggle">
+                    <span class="slider"></span>
+                </label>
+                <span class="control-label">Animate</span>
+            </div>
+
+            <div class="control-row">
+                <label class="ios-switch">
+                    <input type="checkbox" id="hideToggle">
+                    <span class="slider"></span>
+                </label>
+                <span class="control-label">Hide</span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
